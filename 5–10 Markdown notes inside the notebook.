@@ -1,0 +1,9 @@
+📌 Importing Libraries
+📌 Reading the Dataset
+📌 Understanding dataset structure (shape/info/describe)
+📌 Checking missing values + duplicates
+📌 Cleaning column names
+📌 Cleaning text/categorical values
+📌 Outlier handling
+📌 Feature engineering (total_score)
+📌 Saving cleaned file
